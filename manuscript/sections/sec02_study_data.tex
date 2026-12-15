@@ -22,7 +22,7 @@ Primary lake-volume reconstruction, optical water mapping, and 2D permafrost def
 
 \emph{Satellite altimetry, optical imagery, and SAR.} Lake water-surface elevation is derived from ICESat-2 ATL13 v007 laser altimetry \citep{Jasinski2025} and independently validated against DAHITI radar altimetry \citep{Schwatke2015}. Annual lake and peripheral-pond shorelines, summer NDVI, and pass-level ice screening rely on $10\ \mathrm{m}$ Sentinel-2 MSI L2A imagery cross-checked with Landsat-8/9 C2 L2. Fusing Sentinel-2 with daily $500\ \mathrm{m}$ MODIS reflectance and snow products yields continuous daily lake-ice fractions over 2018--2024. Dual-track C-band Sentinel-1 IW VV imagery from ascending track A143 and descending track D150 spans a 102-month overlap (March 2017--August 2025), providing $98$ common monthly epochs (four months lack dual-track pairing; Table~\ref{tab:sar}) to stabilize harmonic separation of secular subsidence from seasonal freeze--thaw oscillation.
 
-\emph{Environmental, topographic, and hydro-meteorological datasets.} Watershed delineation uses MERIT digital elevation model (DEM) and MERIT Hydro \citep{Yamazaki2019}, and local terrain derivatives rely on $30\ \mathrm{m}$ Copernicus DEM GLO-30 \citep{ESA2022}. Permafrost process attribution incorporates the open-access $90\ \mathrm{m}$ peak-thaw active-layer moisture (ALM, \% volumetric water content, VWC) product archived at NCDC \citep{Du2026}, validated across $342$ QTP in-situ active-layer sites at $R^2 = 0.59$--$0.61$ and an RMSE near $0.08\ \mathrm{m}^3\,\mathrm{m}^{-3}$. Complementary layers include $1\ \mathrm{km}$ shallow $2$--$3\ \mathrm{m}$ and deep $5$--$10\ \mathrm{m}$ ground-ice estimates \citep{Zou2024}, $250\ \mathrm{m}$ SoilGrids v2.0 subsurface soil attributes \citep{Poggio2021}, $1\ \mathrm{km}$ regional MAGT \citep{Ran2021}, the high-resolution QTP RTS inventory \citep{Luo2022}, the QTP permafrost map \citep{Zou2017}, and RGI v7.0 \citep{RGI2023}. Closed-basin water-budget fluxes use $1/30^\circ$ TPMFD precipitation and meteorology \citep{Yang2023,Jiang2025}, 8-day $500\ \mathrm{m}$ PML\_V2.2a terrestrial $ET$ \citep{Zhang2019,XuPML2026}, and $0.25^\circ$ GLDAS-2.1 Noah snow water equivalent \citep{Rodell2004}. Auxiliary datasets comprise $0.1^\circ$ ERA5-Land \citep{MunozSabater2021} for 1990--2024 climatic context, 2018--2024 thawing degree days (TDD), and coarse-grid benchmarking, alongside IMERG, CHIRPS, and MOD16 multi-product comparisons and daily gauge records from Tuotuohe and Wudaoliang stations.
+\emph{Environmental, topographic, and hydro-meteorological datasets.} Watershed delineation uses MERIT digital elevation model (DEM) and MERIT Hydro \citep{Yamazaki2019}, and local terrain derivatives rely on $30\ \mathrm{m}$ Copernicus DEM GLO-30 \citep{ESA2022}. Permafrost process attribution incorporates the open-access $90\ \mathrm{m}$ peak-thaw active-layer moisture (ALM, \% volumetric water content, VWC) product archived at NCDC \citep{Du2026}, validated across $342$ QTP in-situ active-layer sites at $R^2 = 0.59$--$0.61$ and an RMSE near $0.08\ \mathrm{m}^3\,\mathrm{m}^{-3}$. Complementary layers include $1\ \mathrm{km}$ shallow $2$--$3\ \mathrm{m}$ and deep $5$--$10\ \mathrm{m}$ ground-ice estimates \citep{Zou2024}, $250\ \mathrm{m}$ SoilGrids v2.0 subsurface soil attributes \citep{Poggio2021}, $1\ \mathrm{km}$ regional MAGT \citep{Ran2021}, the high-resolution QTP RTS inventory \citep{Luo2022}, the QTP permafrost map \citep{Zou2017}, and RGI v7.0 \citep{RGI2023}. Closed-basin water-budget fluxes use $1/30^\circ$ TPMFD precipitation and meteorology \citep{Yang2023,Jiang2025}, 8-day $500\ \mathrm{m}$ PML\_V2.2a terrestrial $ET$ \citep{Zhang2019,XuPML2026}, and $0.25^\circ$ GLDAS-2.1 Noah snow water equivalent \citep{Rodell2004}. Auxiliary datasets comprise $0.1^\circ$ ERA5-Land \citep{MunozSabater2021} for 1990--2024 climatic context, 2018--2024 thawing degree days (TDD), and coarse-grid benchmarking, alongside IMERG V07, CHIRPS, and MOD16A2GF multi-product comparisons.
 
 \begin{table}[!htbp]
   \centering
@@ -39,7 +39,7 @@ Primary lake-volume reconstruction, optical water mapping, and 2D permafrost def
     Lake area \& ice & Sentinel-2 MSI L2A ($10\ \mathrm{m}$) & ESA Copernicus \\
                      & Landsat-8/9 C2 L2 ($30\ \mathrm{m}$) & USGS \\
                      & MODIS MOD09GA/MYD09GA, MOD10A1/MYD10A1 ($500\ \mathrm{m}$) & NASA LP DAAC \\
-    Permafrost deformation & Sentinel-1A IW SLC ($5\ \mathrm{m} \times 20\ \mathrm{m}$) & ESA Copernicus (Table~\ref{tab:sar}) \\
+    Permafrost deformation & Sentinel-1 IW SLC ($5\ \mathrm{m} \times 20\ \mathrm{m}$) & ESA Copernicus (Table~\ref{tab:sar}) \\
     Topography & MERIT DEM \& MERIT Hydro ($90\ \mathrm{m}$) & Univ. of Tokyo \citep{Yamazaki2019} \\
                & Copernicus DEM GLO-30 ($30\ \mathrm{m}$) & \citet{ESA2022} \\
     Permafrost \& soil & ALM, \% VWC ($90\ \mathrm{m}$) & NCDC \citep{Du2026} \\
@@ -52,14 +52,14 @@ Primary lake-volume reconstruction, optical water mapping, and 2D permafrost def
                                  & ERA5-Land reanalysis ($0.1^\circ$) & ECMWF CDS \citep{MunozSabater2021} \\
                                  & PML\_V2.2a terrestrial $ET$ ($500\ \mathrm{m}$) & GEE \citep{Zhang2019,XuPML2026} \\
                                  & GLDAS-2.1 Noah snow water equivalent ($0.25^\circ$) & NASA GES DISC \citep{Rodell2004} \\
-                                 & IMERG V07, CHIRPS, MOD16 \& CMA gauges & NASA / UCSB / CMA \\
+                                 & IMERG V07, CHIRPS, and MOD16A2GF & NASA / UCSB / GEE \\
     \bottomrule
   \end{tabularx}
 \end{table}
 
 \begin{table}[!htbp]
   \centering
-  \caption{Acquisition geometry and SBAS-InSAR network parameters of dual-track C-band Sentinel-1A SAR datasets over the Cuodarima watershed.}
+  \caption{Acquisition geometry and SBAS-InSAR network parameters of dual-track C-band Sentinel-1 SAR datasets over the Cuodarima watershed.}
   \label{tab:sar}
   \footnotesize
   \renewcommand{\arraystretch}{1.15}
