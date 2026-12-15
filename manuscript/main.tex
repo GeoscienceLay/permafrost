@@ -9,13 +9,14 @@
 \usepackage{setspace}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
-\graphicspath{{figures_revised/}{./}}
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
 \usepackage{caption}
 \usepackage[mathlines]{lineno}
 \usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures_v38_rev/}}
 
 \setstretch{1.18}
 \captionsetup{font=small,labelfont=bf,skip=6pt}
@@ -29,7 +30,7 @@
 
 \begin{frontmatter}
 
-\title{Potential water equivalent of permafrost thaw settlement relative to rapid lake expansion in a glacier-free Qinghai--Tibetan Plateau watershed}
+\title{Quantifying subaerial permafrost thaw contribution to alpine lake expansion in a glacier-free Qinghai--Tibetan Plateau watershed using dual-track 2D InSAR}
 
 \author[inst1]{[First Author]}
 \author[inst1,inst2]{[Second Author]}
@@ -41,19 +42,19 @@
 \affiliation[inst2]{organization={[Department / Institute Placeholder 2, University / Academy Placeholder 2]}, city={[City]}, country={[Country]}}
 
 \begin{abstract}
-Rapid endorheic lake expansion on the Qinghai--Tibetan Plateau coincides with permafrost warming, yet how permafrost thaw relates to lake volume growth remains poorly constrained in glacier-free basins. We examine observable subaerial permafrost thaw relative to lake expansion in the closed, glacier-free Cuodarima watershed ($646.2\ \mathrm{km}^2$), underlain by continuous permafrost, using satellite altimetry, optical imagery, ascending--descending Sentinel-1 InSAR, and a closed-basin water balance (2018--2024). Cuodarima Lake rose $2.54 \pm 0.27\ \mathrm{m}$, expanded $6.94\ \mathrm{km}^2$, and gained $266.0 \pm 28.7\ \mathrm{Mm}^3$ ($1\ \mathrm{Mm}^3 = 10^6\ \mathrm{m}^3$; $68.6\ \mathrm{mm\,yr}^{-1}$). Across $530.9\ \mathrm{km}^2$ of persistent land, vertical thaw settlement---isolated from hillslope creep---equals a six-year potential water equivalent of $4.27\ \mathrm{Mm}^3$, or $1.61\%$ of lake gain ($1.40\%$--$1.91\%$ across two-dimensional sensitivity tests; $1.52\%$ against September-equivalent gain; signed net integral $0.16\%$). Irreversible subsidence ($>2\ \mathrm{mm\,yr}^{-1}$) covers $24.0\%$ of land yet concentrates $87.1\%$ of thaw water on moist nearshore fans ($29.5\%$ within $0$--$1\ \mathrm{km}$ of shore), whereas uplands show reversible heave or creep. Normalized thaw yield ($1.10\ \mathrm{mm\,yr}^{-1}$) nears Selin Co ($1.3\ \mathrm{mm\,yr}^{-1}$), showing that the small ratio mainly reflects lake growth three to six times faster than in previously assessed basins. Over 2018--2023, net atmospheric supply with seasonal lake ice ($212.4\ \mathrm{Mm}^3$) fits lake gain ($204.1$--$227.6\ \mathrm{Mm}^3$), but its $\pm 202\ \mathrm{Mm}^3$ uncertainty precludes isolating $\sim 1.6\%$ fluxes. Localized thaw hotspots thus coexist with a modest basin-scale ratio, while active-layer retention and unobserved subsurface thaw still bound actual inflow.
+Driven by regional warming and wetting, endorheic alpine lakes across the Qinghai--Tibetan Plateau have expanded rapidly, making it essential to partition atmospheric net precipitation and permafrost thaw within closed watershed water budgets. However, reported permafrost meltwater shares vary widely across basins, and the hydrological linkage from localized thaw subsidence to closed-lake mass balance remains poorly constrained. Here we investigate the closed, glacier-free continuous-permafrost Cuodarima watershed ($646.2\ \mathrm{km}^2$) by combining satellite altimetry, optical imagery, and ascending--descending two-dimensional (2D) Sentinel-1 InSAR over 2018--2024 with high-resolution dynamic-ice water-budget modeling. Results show that Cuodarima Lake rose by $2.54 \pm 0.27\ \mathrm{m}$ and gained $266.0 \pm 28.7\ \mathrm{Mm}^3$ ($1\ \mathrm{Mm}^3 = 10^6\ \mathrm{m}^3$) during 2018--2024. Across all $530.90\ \mathrm{km}^2$ of persistent land, vertical thaw settlement isolated from hillslope creep yielded a six-year potential water equivalent of $4.27\ \mathrm{Mm}^3$, representing $1.61\%$ of lake expansion ($1.40\%$--$1.91\%$ across 2D sensitivity tests). Unfiltered single-track InSAR aliased downslope hillslope creep into apparent subsidence and overestimated this volume by $29\%$--$35\%$. Environmental diagnostics indicate that persistent subsidence concentrates on moist nearshore alluvial fans, whereas flat depressions undergo reversible seasonal heave and steeper uplands experience lateral creep; upland pond evaporation and active-layer retention further limit meltwater export. Over 2018--2023, dynamic-ice net atmospheric water supply ($212.4\ \mathrm{Mm}^3$) is first-order consistent with observed lake growth ($204.1$--$227.6\ \mathrm{Mm}^3$) within wide forcing uncertainty ($\pm 202\ \mathrm{Mm}^3$). Overall, recent rapid expansion of Cuodarima Lake is consistent with atmospheric net-precipitation control, while subaerial permafrost thaw contributes a minor potential share.
 \end{abstract}
 
 \begin{highlights}
-\item Cuodarima Lake gained $266.0\ \mathrm{Mm}^3$ (2018--2024); 2D thaw equivalent is $1.61\%$.
-\item Active subsidence spans $24.0\%$ of land yet holds $87.1\%$ of thaw water.
-\item Thaw concentrates on moist nearshore fans; uplands show heave or creep.
-\item Thaw yield ($1.10\ \mathrm{mm\,yr}^{-1}$) nears Selin Co, yet $6\times$ faster lake growth dilutes ratio.
-\item Atmospheric supply fits lake gain, yet $\pm 202\ \mathrm{Mm}^3$ error cannot isolate $\sim 1.6\%$.
+\item Glacier-free Cuodarima Lake gained $266.0\ \mathrm{Mm}^3$ ($+2.54\ \mathrm{m}$) over 2018--2024.
+\item Six-year potential thaw water equals $4.27\ \mathrm{Mm}^3$, or $1.61\%$ ($1.40\%$--$1.91\%$).
+\item Persistent thaw clusters monotonically on moist fans with $93.3\%$ RTS overlap.
+\item Motion decouples into nearshore thaw, flat heave, and creep; ponds curb export.
+\item Net atmospheric supply ($212.4\ \mathrm{Mm}^3$) fits 2018--2023 lake gain within error.
 \end{highlights}
 
 \begin{keyword}
-Permafrost thaw settlement \sep Potential water equivalent \sep Alpine lake expansion \sep Sentinel-1 InSAR \sep Closed-basin water balance \sep Qinghai--Tibetan Plateau
+Permafrost thaw settlement \sep Alpine lake volume expansion \sep Dual-track 2D InSAR \sep Closed-basin water balance \sep Thermokarst ponds \sep Qinghai--Tibetan Plateau
 \end{keyword}
 
 \end{frontmatter}
