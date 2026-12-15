@@ -1,0 +1,66 @@
+\section{Study area and data}
+\label{sec:study_data}
+
+\subsection{Study area}
+\label{sec:study_area}
+
+The Cuodarima watershed ($35.25^\circ$--$35.43^\circ\mathrm{N}$, $91.68^\circ$--$92.25^\circ\mathrm{E}$) is a closed alpine basin covering $646.2\ \mathrm{km}^2$ in southeastern Hoh Xil on the northern margin of the Yangtze River Source Region (Fig.~\ref{fig:study_area}a, b). Centripetal streams drain directly into central Cuodarima Lake ($\sim 105\ \mathrm{km}^2$, land-to-lake ratio $\sim 5:1$). Elevation rises from the lake surface near $4789\ \mathrm{m}$ a.s.l. to surrounding divides reaching $5398\ \mathrm{m}$ a.s.l., with a basin median of $4944\ \mathrm{m}$. Topography is asymmetric: gentle alluvial fans and lacustrine plains border the southern, southeastern, and western shores, whereas steeper northern and eastern divides feed an eastern tributary valley entering the southeastern bay (Fig.~\ref{fig:study_area}b).
+
+Over five complete hydrological years (September 2018--August 2023), the gauge-constrained Third Pole Meteorological Forcing Dataset (TPMFD) indicates a mean annual air temperature of $-6.1^\circ\mathrm{C}$ and annual precipitation of $456\ \mathrm{mm\,yr}^{-1}$, with $89.4\%$ falling during May--September (\citealp{Yang2023,Jiang2025}; Fig.~\ref{fig:study_area}c). Seasonal lake ice covers Cuodarima Lake for roughly seven months annually. For multi-decadal context through 2024, ERA5-Land reanalysis indicates warming at $+0.47^\circ\mathrm{C\ decade}^{-1}$ ($p = 0.008$) and wetting at $+27\ \mathrm{mm\ decade}^{-1}$ ($p < 0.001$) over 1990--2024 (\citealp{MunozSabater2021}; Fig.~\ref{fig:study_area}d). The 2018--2024 study period therefore ranks among the warmest and wettest intervals of the past 35 years (ERA5-Land's wet precipitation bias is evaluated in Sect.~\ref{sec:disc_wb}).
+
+The entire catchment lies within continuous permafrost (\citealp{Zou2017}; Fig.~\ref{fig:study_area}a), with a modeled mean annual ground temperature (MAGT) averaging $-1.8^\circ\mathrm{C}$ \citep{Ran2021}. According to the Randolph Glacier Inventory (RGI v7.0; \citealp{RGI2023}), the watershed contains zero modern glaciers. Circum-lake terrain is sparsely vegetated (median summer Sentinel-2 NDVI $\sim 0.2$), and nearshore alluvial--lacustrine plains are underlain mainly by loamy soils \citep{Poggio2021}. Unperturbed by major human regulation or the 2011 Zonag Lake outburst \citep{Liu2019}, Cuodarima allows the relationship between subaerial permafrost thaw and rapid lake expansion to be examined without glacial or outburst interference.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/Fig01_Study_Area_v38.pdf}
+\caption{Geographic setting, topography, and hydro-climate of the Cuodarima watershed. (a) Location (red box) within the QTP permafrost distribution \citep{Zou2017}. (b) Watershed topography, drainage divide, centripetal stream network (upstream area $\ge 1.5\ \mathrm{km}^2$), flow direction, and Cuodarima Lake. (c) Mean monthly watershed air temperature and precipitation ($\pm 1\ \mathrm{SD}$ interannual spread) from TPMFD during September 2018--August 2023. (d) Annual watershed air temperature and precipitation from ERA5-Land during 1990--2024 with linear trends and the 2018--2024 study window shaded.}
+\label{fig:study_area}
+\end{figure}
+
+\subsection{Multi-source datasets and nested time windows}
+\label{sec:datasets}
+
+Four nested time windows structure this study (Tables~\ref{tab:datasets} and \ref{tab:sar_specs}). First, a $102$-month Sentinel-1A overlap (March 2017--August 2025; $98$ common monthly epochs) stabilizes harmonic separation of secular vertical velocity from seasonal freeze--thaw motion. Second, the six-year 2018--2024 calendar-year altimetry record (including the December 2024 pass) provides primary lake volume gain and concurrent six-year thaw-settlement water accounting. Third, phase-matched September-equivalent endpoints over 2018--2024 and 2018--2023 remove seasonal sampling mismatch. Fourth, the five complete hydrological years with TPMFD coverage (September 2018--August 2023) support the closed-basin water-balance check.
+
+\emph{Altimetry, optical imagery, and SAR.} Lake water-surface elevation comes from ICESat-2 ATL13 v007 laser altimetry \citep{Jasinski2025}, independently validated against radar altimetry from the Database for Hydrological Time Series of Inland Waters (DAHITI; \citealp{Schwatke2015}). Annual shorelines, summer NDVI, and pass-level ice screening use $10\ \mathrm{m}$ Sentinel-2 Level-2A imagery cross-checked with Landsat-8/9 scenes. Fusing Sentinel-2 with daily $500\ \mathrm{m}$ MODIS reflectance and snow products yields continuous daily lake-ice fractions over 2018--2024. Ascending (A143) and descending (D150) Sentinel-1A Interferometric Wide (IW) VV-polarized imagery provides the $98$ common monthly epochs (four months lack paired scenes; Table~\ref{tab:sar_specs}).
+
+\emph{Environmental and hydro-meteorological datasets.} Watershed delineation uses $90\ \mathrm{m}$ MERIT DEM and MERIT Hydro \citep{Yamazaki2019}, whereas terrain derivatives use $30\ \mathrm{m}$ Copernicus DEM GLO-30 \citep{ESA2022}. Permafrost and soil layers include $90\ \mathrm{m}$ peak-thaw active-layer moisture (ALM, \% volumetric water content; \citealp{Du2026}; $R^2 = 0.59$--$0.61$, RMSE $\approx 0.08\ \mathrm{m}^3\,\mathrm{m}^{-3}$ across $342$ QTP sites). Additional auxiliary layers comprise $1\ \mathrm{km}$ shallow ($2$--$3\ \mathrm{m}$) and deeper ($5$--$10\ \mathrm{m}$) ground-ice estimates \citep{Zou2024}, SoilGrids v2.0 ($30$--$100\ \mathrm{cm}$; \citealp{Poggio2021}), regional MAGT \citep{Ran2021}, and the QTP RTS inventory \citep{Luo2022} (Table~\ref{tab:datasets}). Because \citet{Du2026} ALM fuses Sentinel-1 backscatter (though not interferometric phase), ALM associations are cross-checked against independent optical NDVI, DEM topography, mapped RTS, and ground ice. Water-balance forcing combines $1/30^\circ$ TPMFD meteorology \citep{Yang2023,Jiang2025}, $500\ \mathrm{m}$ PML\_V2.2a terrestrial $ET$ \citep{Zhang2019,XuPML2026}, and GLDAS-2.1 Noah snow water equivalent (SWE; \citealp{Rodell2004}). Auxiliary products (ERA5-Land, GPM IMERG V07, CHIRPS, MOD16A2GF $ET$, and CMA daily gauge records at Tuotuohe and Wudaoliang) provide forcing-ensemble context (Table~\ref{tab:datasets}).
+
+\begin{table}[!htbp]
+\centering
+\caption{Summary of multi-source datasets used in the Cuodarima watershed.}
+\label{tab:datasets}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{L{2.85cm} L{6.55cm} L{1.95cm} Y}
+\toprule
+Category & Dataset (spatial resolution) & Period & Source \\
+\midrule
+Lake water level & ICESat-2 ATL13 v007 ($\sim 11\ \mathrm{m}$); DAHITI ID 10457 & 2018--2024 & NSIDC \citep{Jasinski2025}; DGFI-TUM \citep{Schwatke2015} \\
+Lake area \& ice & Sentinel-2 MSI L2A ($10\ \mathrm{m}$); Landsat-8/9 C2 L2 ($30\ \mathrm{m}$); MODIS MOD09GA/MYD09GA \& MOD10A1/MYD10A1 ($500\ \mathrm{m}$) & 2018--2024 & ESA; USGS; NASA LP DAAC \\
+Permafrost deformation & Sentinel-1A IW SLC ($5\ \mathrm{m}\times 20\ \mathrm{m}$) & 2017--2025 & ESA Copernicus (Table~\ref{tab:sar_specs}) \\
+Topography & MERIT DEM \& Hydro ($90\ \mathrm{m}$); Copernicus GLO-30 ($30\ \mathrm{m}$) & Static & \citet{Yamazaki2019}; \citet{ESA2022} \\
+Permafrost \& soil & ALM, \% VWC ($90\ \mathrm{m}$, 2009--2024); ground ice, $2$--$3\ \mathrm{m}$ \& $5$--$10\ \mathrm{m}$ layers ($1\ \mathrm{km}$); SoilGrids v2.0, $30$--$100\ \mathrm{cm}$ ($250\ \mathrm{m}$); MAGT ($1\ \mathrm{km}$, 2005--2015); QTP RTS (2016--2020); permafrost map ($1\ \mathrm{km}$); RGI v7.0 & 2005--2024 / Static & NCDC \citep{Du2026,Ran2021}; \citet{Zou2024,Zou2017}; ISRIC \citep{Poggio2021}; \citet{Luo2022,RGI2023} \\
+Water-balance forcing & TPMFD ($1/30^\circ$); PML\_V2.2a $ET$ ($500\ \mathrm{m}$); GLDAS-2.1 Noah SWE ($0.25^\circ$) & 2018--2023 & TPDC \citep{Yang2023,Jiang2025}; GEE \citep{Zhang2019,XuPML2026}; GES DISC \citep{Rodell2004} \\
+Auxiliary forcing \& gauges & ERA5-Land ($0.1^\circ$, 1990--2024); GPM IMERG V07 ($0.1^\circ$); CHIRPS ($0.05^\circ$); MOD16A2GF $ET$ ($500\ \mathrm{m}$); Tuotuohe \& Wudaoliang daily gauges (2009--2021) & 1990--2024 & ECMWF \citep{MunozSabater2021}; NASA / UCSB (GEE); CMA \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Acquisition geometry and SBAS-InSAR network parameters of ascending and descending C-band Sentinel-1A SAR datasets over the Cuodarima watershed.}
+\label{tab:sar_specs}
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\textwidth}{L{0.90cm} L{2.00cm} L{2.75cm} R{2.10cm} R{1.85cm} L{2.25cm} Y}
+\toprule
+Track & Orbit \& frame & Common overlap & Scenes (overlap / 18--24) & Pairs (retained) & Incidence / heading & Median baseline (temp. / perp.) \\
+\midrule
+A143 & Ascending (F106--111) & Mar 2017--Aug 2025 & 239 / 202 & 699 (697) & $38.7^\circ$ / $-13.1^\circ$ & $24\ \mathrm{d}$ ($12$--$72\ \mathrm{d}$) / $63\ \mathrm{m}$ \\
+D150 & Descending (F475) & Mar 2017--Aug 2025 & 245$^{\dagger}$ / 206 & 770$^{\dagger}$ (769) & $40.8^\circ$ / $+193.1^\circ$ & $24\ \mathrm{d}$ ($12$--$72\ \mathrm{d}$) / $51\ \mathrm{m}$ \\
+\bottomrule
+\end{tabularx}
+\vspace{2pt}
+\parbox{\textwidth}{\scriptsize\emph{Note:} C-band ($5.405\ \mathrm{GHz}$, $\lambda = 5.55\ \mathrm{cm}$) Sentinel-1A IW VV imagery ($12\ \mathrm{d}$ repeat), $10\times 2$ multilooked. Scenes report total acquisitions within the 2017--2025 overlap and the 2018--2024 primary window. $^{\dagger}$D150 was inverted over $261$ acquisitions ($770$ pairs, $769$ retained) before alignment to the common overlap (Jul 2017, Jul 2023, Jun 2024, and Jun 2025 lack paired ascending--descending scenes).}
+\end{table}

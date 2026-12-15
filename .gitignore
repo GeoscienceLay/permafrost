@@ -1,0 +1,53 @@
+# ============================================================
+# LaTeX 编译临时文件
+# ============================================================
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# ============================================================
+# Python 缓存与虚拟环境
+# ============================================================
+__pycache__/
+.venv/
+
+# ============================================================
+# 系统临时文件
+# ============================================================
+Thumbs.db
+.DS_Store
+
+# ============================================================
+# 已有大型科研数据、历史归档、外部工具与 WSL 符号链接目录
+# （避免大体积二进制包与跨系统符号链接进入论文写作 Git 仓库）
+# ============================================================
+*.tar.gz
+/.cuodarima_v21_review_9wf8hb1c/
+/00_documentation/
+/01_data/
+/02_code/
+/03_experiments/
+/04_figures/
+/05_paper/
+/06_historical_comparisons/
+/07_workspace/
+/99_manifests/
+/CURRENT/
+/cuodarima_hybrid_and_lsti_export/
+/cuodarima_hybrid_and_lsti_export_r01_corrected/
+/cuodarima_winter_long_baseline_export/
+/*_TPMFD/
+/manuscript_Draft/
+/output/
+/P-Accept/
+/p_accept_runs/
+/REFACTOR_PLAN.md
+/referencepaper/
+/review/
+/tmp/
